@@ -21,7 +21,7 @@ Total = Over / Under
 No API keys are required to run the main analysis—the cleaned and graded dataset is already included in this repository. However, if you are interested, I am happy to share my API keys with you if you would like to run this on your personal computer ofline from the Github.
 
 1. Install the required Python packages:
-   pip install pandas numpy scipy matplotlib pyarrow jupyter
+   pip install pandas numpy scipy matplotlib pyarrow jupyter python-donenv
 
 2. Open and run all cells from top to bottom in:
     historic_odds.ipynb - This goes over how the data was collected and put together. This will cover part 2 along with the SRC funtions.
