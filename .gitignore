@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignored notebooks
+backtest_analysis.ipynb
+current_odds.ipynb
+
+# Large / raw data
+data/raw/
+data/processed/backtest_all_sports.csv
